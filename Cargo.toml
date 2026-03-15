@@ -1,0 +1,10 @@
+[package]
+name = "matrix-alias-bot"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+matrix-sdk = { version = "0.16.0", features = ["markdown", "anyhow", "bundled-sqlite"] }
+tokio = { version = "1.0", features = ["full"] }
+tracing-subscriber = "0.3"
+anyhow = "1.0"
