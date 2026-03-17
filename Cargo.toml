@@ -5,6 +5,10 @@ edition = "2024"
 
 [dependencies]
 matrix-sdk = { version = "0.16.0", features = ["markdown", "anyhow", "bundled-sqlite"] }
-tokio = { version = "1.0", features = ["full"] }
-tracing-subscriber = "0.3"
+tokio = { version = "1.0", features = ["full", "tracing"] }
+tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
 anyhow = "1.0"
+tracing = "0.1"
+rusqlite = { version = "0.37" }
+serde = { version = "1.0", features = ["derive"] }
+dotenvy = "0.15"
